@@ -1,0 +1,91 @@
+{
+  "from": "SANTOS [BRSSZ]",
+  "to": "SHANGHAI [CNSHA]",
+  "from_code": "BRSSZ",
+  "to_code": "CNSHA",
+  "values": [
+    {
+      "category": "Sea Freight (FRT)",
+      "value": "900",
+      "currency": "USD",
+      "created_at": "2024-11-04T22:45:26-03:00"
+    },
+    {
+      "category": "Carrier security fee [CSF]",
+      "value": "11",
+      "currency": "USD",
+      "created_at": "2024-11-04T22:45:26-03:00"
+    },
+    {
+      "category": "Bunker recovery charge [BRC]",
+      "value": "772",
+      "currency": "USD",
+      "created_at": "2024-11-04T22:45:26-03:00"
+    },
+    {
+      "category": "Pilotage service cost [PSC]",
+      "value": "36",
+      "currency": "USD",
+      "created_at": "2024-11-04T22:45:26-03:00"
+    },
+    {
+      "category": "Terminal handling charge [THC]",
+      "value": "1260",
+      "currency": "BRL",
+      "created_at": "2024-11-04T22:45:26-03:00"
+    },
+    {
+      "category": "ship and port security charge (pol) [SPS]",
+      "value": "116",
+      "currency": "BRL",
+      "created_at": "2024-11-04T22:45:26-03:00"
+    },
+    {
+      "category": "Documentation fee [DOC]Per Bill of lading",
+      "value": "578",
+      "currency": "BRL",
+      "created_at": "2024-11-04T22:45:26-03:00"
+    },
+    {
+      "category": "Seal fee [SEL]",
+      "value": "51",
+      "currency": "BRL",
+      "created_at": "2024-11-04T22:45:26-03:00"
+    },
+    {
+      "category": "CNYCargo data declaration [CDD]Per Bill of lading",
+      "value": "30",
+      "currency": "USD",
+      "created_at": "2024-11-04T22:45:26-03:00"
+    },
+    {
+      "category": "",
+      "value": "2,064.30",
+      "currency": "USD",
+      "created_at": "2024-11-04T22:45:26-03:00"
+    },
+    {
+      "category": "",
+      "value": "261.63",
+      "currency": "USD",
+      "created_at": "2024-11-04T22:45:26-03:00"
+    },
+    {
+      "category": "",
+      "value": "0.00",
+      "currency": "USD",
+      "created_at": "2024-11-04T22:45:26-03:00"
+    }
+  ],
+  "created_at": "2024-11-04T22:45:26-03:00",
+  "values_simplify": {
+    "frt": "900",
+    "csf": "11",
+    "brc": "772",
+    "psc": "36",
+    "thc": "1260",
+    "sps": "116",
+    "sel": "578",
+    "cdd": "51"
+  }
+}
